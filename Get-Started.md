@@ -20,3 +20,10 @@
     cd build
     cmake -GXcode ../
     xcodebuild
+
+## Build the examples on Windows
+
+    mkdir build
+    cd build
+    cmake.exe -G"Visual Studio 14 2015 Win64" ../
+    msbuild vstsdk.sln
