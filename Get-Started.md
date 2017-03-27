@@ -2,10 +2,7 @@
 
 ## Get the source code from GitHub
 
-    git pull https://github.com/steinbergmedia/vst3sdk.git
-    cd vst3sdk
-    git submodules init
-    git submodules update
+    git clone --recursive https://github.com/steinbergmedia/vst3sdk.git
 
 ## Build the examples on Linux
 
