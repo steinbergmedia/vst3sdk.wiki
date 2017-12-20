@@ -8,19 +8,19 @@
 
     mkdir build
     cd build
-    cmake ../
-    make
+    cmake ../vst3sdk
+    make  (or alternatively cmake --build .)
 
 ## Build the examples on macOS
 
     mkdir build
     cd build
-    cmake -GXcode ../
-    xcodebuild
+    cmake -GXcode ../vst3sdk
+    xcodebuild  (or alternatively cmake --build .)
 
 ## Build the examples on Windows
 
     mkdir build
     cd build
-    cmake.exe -G"Visual Studio 14 2015 Win64" ../
-    msbuild.exe vstsdk.sln
+    cmake.exe -G"Visual Studio 15 2017 Win64" ../vst3sdk
+    msbuild.exe vstsdk.sln   (or alternatively cmake --build .)
